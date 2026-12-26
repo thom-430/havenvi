@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Havenvi</title>
+<script>
+// GitHub Pages SPA redirect : renvoie vers index.html avec le path encodé
+var l = window.location;
+l.replace(l.protocol+'//'+l.hostname+(l.port?':'+l.port:'')+l.pathname.split('/').slice(0,1+1).join('/')+'/?p='+encodeURIComponent(l.pathname.slice(1)+l.search)+(l.hash||''));
+</script>
+</head>
+<body></body>
+</html>
